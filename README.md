@@ -21,7 +21,7 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 
 **Under Review**
 - **Exploring What to Preserve for Reasoning and Action in Structured Pruning of Driving VLAs** (first author)  
-  *ICLR 2027 (under review)*
+  *ICLR 2027 (under review)* · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
 
 - **PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning**  
   *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2610.18865) · [Project Page](https://cvlab-kaist.github.io/PlayGround/) · [Code](https://github.com/cvlab-kaist/PlayGround)
@@ -44,7 +44,7 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 
 **Workshop**
 - **One Loss Is Not Enough: Cross-Objective Structured Pruning for Reasoning Vision–Language–Action Models** (first author)  
-  *ODI, PTA & VLM4RWD Workshops @ NeurIPS 2026* · Preliminary version of the ICLR 2027 submission
+  *ODI, PTA & VLM4RWD Workshops @ NeurIPS 2026* · Preliminary version of the ICLR 2027 submission · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
 
 - **Referring Video Object Segmentation via Language-Aligned Track Selection** (co-first\*)  
   *AdaptFM Workshop @ ICML 2026* · [Paper](https://arxiv.org/abs/2412.01136) · [Project Page](https://cvlab-kaist.github.io/SOLA/) · [Code](https://github.com/cvlab-kaist/SOLA)
