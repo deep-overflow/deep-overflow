@@ -20,8 +20,8 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 <sub>\* co-first author</sub>
 
 **Under Review**
-- **Exploring What to Preserve for Reasoning and Action in Structured Pruning of Driving VLAs** (first author)  
-  *ICLR 2027 (under review)* · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
+- **Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action** (first author)  
+  *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2611.31240) · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
 
 - **PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning**  
   *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2610.18865) · [Project Page](https://cvlab-kaist.github.io/PlayGround/) · [Code](https://github.com/cvlab-kaist/PlayGround)
