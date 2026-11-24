@@ -69,6 +69,7 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 ## 🌎 Links
 
 - 📧 [star._.overflow@kaist.ac.kr](mailto:star._.overflow@kaist.ac.kr)
+- 📄 [CV](https://drive.google.com/file/d/15AqdIUEX2WPspMVO5i35iW64xptlzjWR/view?usp=sharing)
 - 🌐 [Google Scholar](https://scholar.google.com/citations?user=2DpCfdcAAAAJ&hl=en)  
 - 💼 [LinkedIn](https://www.linkedin.com/in/seongchan-kim-776b88267)
 - 🐦 [X (Twitter)](https://x.com/seongchank56299)
