@@ -20,18 +20,18 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 <sub>\* co-first author</sub>
 
 **Under Review**
-- **PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning**  
-  *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2610.18865) · [Project Page](https://cvlab-kaist.github.io/PlayGround/) · [Code](https://github.com/cvlab-kaist/PlayGround)
-
-- **DreamX: Video Diffusion Model is a Universal Latent Action Learner**  
-  *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2611.05377) · [Project Page](https://cvlab-kaist.github.io/DreamX/) · [Code](https://github.com/cvlab-kaist/DreamX)
-
 - **Factorized MLLM Embeddings for Composed Image Retrieval**  
   *CVPR 2027 (under review)* · [Paper](https://arxiv.org/abs/2611.05193) · [Project Page](https://cvlab-kaist.github.io/FactEmbed/) · [Code](https://github.com/cvlab-kaist/FactEmbed)
 
 **Conference**
 - **Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action** (first author)  
   *ICLR 2027* · [Paper](https://arxiv.org/abs/2611.31240) · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
+
+- **PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning**  
+  *ICLR 2027* · [Paper](https://arxiv.org/abs/2610.18865) · [Project Page](https://cvlab-kaist.github.io/PlayGround/) · [Code](https://github.com/cvlab-kaist/PlayGround)
+
+- **DreamX: Video Diffusion Model is a Universal Latent Action Learner**  
+  *ICLR 2027* · [Paper](https://arxiv.org/abs/2611.05377) · [Project Page](https://cvlab-kaist.github.io/DreamX/) · [Code](https://github.com/cvlab-kaist/DreamX)
 
 - **MATRIX: Mask-Track Alignment for Interaction-Aware Video Generation**  
   *ICLR 2026* · [Paper](https://arxiv.org/abs/2510.07310) · [Project Page](https://cvlab-kaist.github.io/MATRIX/) · [Code](https://github.com/cvlab-kaist/MATRIX)
