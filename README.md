@@ -20,9 +20,6 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 <sub>\* co-first author</sub>
 
 **Under Review**
-- **Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action** (first author)  
-  *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2611.31240) · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
-
 - **PLAYGROUND: Progressive Layout Generation with Render-Grounded Planning**  
   *ICLR 2027 (under review)* · [Paper](https://arxiv.org/abs/2610.18865) · [Project Page](https://cvlab-kaist.github.io/PlayGround/) · [Code](https://github.com/cvlab-kaist/PlayGround)
 
@@ -33,6 +30,9 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
   *CVPR 2027 (under review)* · [Paper](https://arxiv.org/abs/2611.05193) · [Project Page](https://cvlab-kaist.github.io/FactEmbed/) · [Code](https://github.com/cvlab-kaist/FactEmbed)
 
 **Conference**
+- **Pruning Autonomous Driving VLAs: What to Preserve for Reasoning and Action** (first author)  
+  *ICLR 2027* · [Paper](https://arxiv.org/abs/2611.31240) · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
+
 - **MATRIX: Mask-Track Alignment for Interaction-Aware Video Generation**  
   *ICLR 2026* · [Paper](https://arxiv.org/abs/2510.07310) · [Project Page](https://cvlab-kaist.github.io/MATRIX/) · [Code](https://github.com/cvlab-kaist/MATRIX)
 
@@ -44,7 +44,7 @@ My research centers on how intelligent systems perceive dynamic scenes and act w
 
 **Workshop**
 - **One Loss Is Not Enough: Cross-Objective Structured Pruning for Reasoning Vision–Language–Action Models** (first author)  
-  *ODI, PTA & VLM4RWD Workshops @ NeurIPS 2026* · Preliminary version of the ICLR 2027 submission · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
+  *ODI, PTA & VLM4RWD Workshops @ NeurIPS 2026* · Preliminary version of our ICLR 2027 paper · [Project Page](https://cvlab-kaist.github.io/MoOP/) · [Code](https://github.com/cvlab-kaist/MoOP)
 
 - **Referring Video Object Segmentation via Language-Aligned Track Selection** (co-first\*)  
   *AdaptFM Workshop @ ICML 2026* · [Paper](https://arxiv.org/abs/2412.01136) · [Project Page](https://cvlab-kaist.github.io/SOLA/) · [Code](https://github.com/cvlab-kaist/SOLA)
